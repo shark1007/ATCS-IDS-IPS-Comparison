@@ -1,0 +1,12 @@
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+/dataset/raw/
+/dataset/processed/
+/models/
+/.env
+/.env.*
+*.zip
+*.pcap
+*.pcapng

@@ -1,0 +1,20 @@
+{
+    "dataset": "CIC-UNSW-NB15",
+    "simulation_type": "Offline IDS/IPS Simulation",
+    "simulation_date": "2026-12-09T11:00:30",
+    "total_records": 89583,
+    "detection_threshold": 0.5,
+    "processing_time_seconds": 0.21,
+    "actual_traffic": {
+        "benign": 71666,
+        "malicious": 17917
+    },
+    "predicted_traffic": {
+        "benign": 70175,
+        "malicious": 19408
+    },
+    "ids_ips_actions": {
+        "allow": 70175,
+        "simulated_block": 19408
+    }
+}

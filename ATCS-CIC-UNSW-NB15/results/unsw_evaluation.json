@@ -1,0 +1,19 @@
+{
+    "dataset": "CIC-UNSW-NB15",
+    "model": "Random Forest",
+    "testing_records": 89583,
+    "accuracy": 0.9820836542647601,
+    "precision": 0.9202390766694146,
+    "recall": 0.9968186638388123,
+    "f1_score": 0.9569993302076356,
+    "roc_auc": 0.9959890726807282,
+    "false_positive_rate": 0.021600200932101694,
+    "false_negative_rate": 0.003181336161187699,
+    "specificity": 0.9783997990678983,
+    "confusion_matrix": {
+        "TN": 70118,
+        "FP": 1548,
+        "FN": 57,
+        "TP": 17860
+    }
+}

@@ -3,3 +3,11 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+
+# CIC-IDS2017 datasets
+ATCS-CIC-IDS2017/dataset/raw/
+ATCS-CIC-IDS2017/dataset/processed/
+
+# CIC-UNSW-NB15 datasets
+ATCS-CIC-UNSW-NB15/dataset/raw/
+ATCS-CIC-UNSW-NB15/dataset/processed/

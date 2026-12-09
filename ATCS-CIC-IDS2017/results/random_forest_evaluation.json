@@ -1,0 +1,20 @@
+{
+    "model": "Random Forest",
+    "dataset_id": "f645b5f317e8dc1eda39b30de6e74b817756039f920a88973f42abf6ed35fbe5",
+    "accuracy": 0.9991173309368502,
+    "precision": 0.99667660943702,
+    "recall": 0.9981418104411436,
+    "f1_score": 0.9974086718414883,
+    "roc_auc": 0.9999653440909111,
+    "false_positive_rate": 0.0006825987959246682,
+    "false_negative_rate": 0.00185818955885639,
+    "specificity": 0.9993174012040753,
+    "confusion_matrix": {
+        "true_negative": 414309,
+        "false_positive": 283,
+        "false_negative": 158,
+        "true_positive": 84871
+    },
+    "testing_records": 499621,
+    "number_of_features": 77
+}

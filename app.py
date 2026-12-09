@@ -21,10 +21,8 @@ st.set_page_config(
 )
 
 APP_DIR = Path(__file__).resolve().parent
-PROJECTS_DIR = APP_DIR.parent
-
-CIC_PROJECT = PROJECTS_DIR / "ATCS-CIC-IDS2017"
-UNSW_PROJECT = PROJECTS_DIR / "ATCS-CIC-UNSW-NB15"
+CIC_PROJECT = APP_DIR / "ATCS-CIC-IDS2017"
+UNSW_PROJECT = APP_DIR / "ATCS-CIC-UNSW-NB15"
 
 
 # ============================================================

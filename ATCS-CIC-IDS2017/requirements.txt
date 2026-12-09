@@ -1,0 +1,7 @@
+# Use Python 3.11 or 3.12. Install with: python -m pip install -r requirements.txt
+# Run stages 3.1 through 3.6 to regenerate the model for this environment.
+joblib==1.4.2
+matplotlib==3.9.2
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.6.1

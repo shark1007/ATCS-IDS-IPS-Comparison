@@ -1,0 +1,8 @@
+Dataset,Feature_Mode,Num_Features,Precision,Recall,F1_Score,FPR,Rows
+CIC-IDS2017,Selected (Good) Features,8,0.9852,0.9245,0.9538,0.0028,20000
+CIC-IDS2017,All Features,78,0.9909,0.9771,0.984,0.0018,20000
+CIC-IDS2017,Low-Rank ('Bad') Features,8,0.0,0.0,0.0,0.0,20000
+CIC-IDS2017,Selected (Good) Features,8,0.9852,0.9245,0.9538,0.0028,20000
+CIC-IDS2017,All Features,78,0.9909,0.9771,0.984,0.0018,20000
+CIC-UNSW-NB15,Selected (Good) Features,8,0.9178,0.9721,0.9442,0.0214,20000
+CIC-UNSW-NB15,Selected (Good) Features,8,0.9259,0.9813,0.9528,0.0196,447915
