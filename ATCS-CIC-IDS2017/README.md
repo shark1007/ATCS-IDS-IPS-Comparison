@@ -75,6 +75,7 @@ python './scripts/3.3 Data Cleaning.py'
 python './scripts/3.4 Feature Preparation.py'
 python './scripts/3.5 Random Forest Model Training.py'
 python './scripts/3.6 Model Evaluation.py'
+python './scripts/3.7 IDS-IPS Simulation.py'
 ```
 
 | Stage | What to expect |
@@ -85,6 +86,8 @@ python './scripts/3.6 Model Evaluation.py'
 | 3.4 Prepare features | Saves 1,998,484 training rows and 499,621 test rows with 77 features. Saves split arrays and a manifest in `dataset/processed/`. |
 | 3.5 Train | Saves a 50-tree Random Forest in `models/` and a training summary in `results/`. |
 | 3.6 Evaluate | Saves `random_forest_evaluation.json`, `confusion_matrix.png`, `roc_curve.png`, and prediction arrays in `results/`. |
+| 3.7 IDS/IPS Simulation | Uses the trained model to classify the testing data and assign simulated `ALLOW` or `SIMULATED_BLOCK` actions. Saves `ids_ips_simulation.json` and `ids_ips_simulation.csv` in `results/`. |
+
 
 ## 4. Compare your results
 
